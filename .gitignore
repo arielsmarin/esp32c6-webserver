@@ -1,0 +1,4 @@
+scripts/wifi_config.py
+*.bin
+__pycache__/
+*.pyc
